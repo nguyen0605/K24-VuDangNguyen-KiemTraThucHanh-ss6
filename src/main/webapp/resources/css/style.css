@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f7fb;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: min(1080px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.site-header {
+    background: #16324f;
+    color: #ffffff;
+    padding: 24px 0;
+}
+
+.brand {
+    color: #f7c948;
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-decoration: none;
+}
+
+.site-header h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.page-content {
+    padding: 32px 0;
+}
+
+.book-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(31, 41, 55, 0.08);
+}
+
+.book-table th,
+.book-table td {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 14px 16px;
+    text-align: left;
+}
+
+.book-table th {
+    background: #e7eef7;
+    color: #16324f;
+}
+
+.book-table tr.highlight {
+    background: #fff4cc;
+    color: #7a4b00;
+    font-weight: 700;
+}
+
+.detail-link,
+.back-link {
+    color: #0f766e;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.detail-link:hover,
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.book-detail {
+    background: #ffffff;
+    border-left: 6px solid #0f766e;
+    box-shadow: 0 8px 24px rgba(31, 41, 55, 0.08);
+    margin-bottom: 24px;
+    padding: 24px;
+}
+
+.book-detail.highlight-box {
+    border-left-color: #d97706;
+    background: #fff8e6;
+}
+
+.book-detail dl {
+    display: grid;
+    gap: 16px;
+    margin: 0;
+}
+
+.book-detail dl div {
+    display: grid;
+    gap: 6px;
+}
+
+.book-detail dt {
+    color: #4b5563;
+    font-weight: 700;
+}
+
+.book-detail dd {
+    margin: 0;
+    font-size: 18px;
+}
+
+.site-footer {
+    border-top: 1px solid #d1d5db;
+    color: #4b5563;
+    padding: 18px 0;
+}
+
+@media (max-width: 700px) {
+    .book-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .site-header h1 {
+        font-size: 26px;
+    }
+}

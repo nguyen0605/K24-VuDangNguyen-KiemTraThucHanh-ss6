@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<body>
+<header th:fragment="siteHeader(pageTitle)" class="site-header">
+    <div class="container">
+        <a class="brand" th:href="@{/books}">Book Store</a>
+        <h1 th:text="${pageTitle}">Tiêu đề trang</h1>
+    </div>
+</header>
+</body>
+</html>

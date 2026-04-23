@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách sách</title>
+    <link rel="stylesheet" th:href="@{/assets/css/style.css}">
+</head>
+<body>
+<div th:replace="~{fragments/header :: siteHeader('Danh sách sách')}"></div>
+
+<main class="container page-content">
+    <table class="book-table">
+        <thead>
+        <tr>
+            <th>Mã số</th>
+            <th>Tên sách</th>
+            <th>Tác giả</th>
+            <th>Giá bán</th>
+            <th>Chi tiết</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="book : ${books}" th:classappend="${book.price >= 300000} ? 'highlight'">
+            <td th:text="${book.id}">1</td>
+            <td th:text="${book.title}">Tên sách</td>
+            <td th:text="${book.author}">Tác giả</td>
+            <td th:text="${#numbers.formatDecimal(book.price, 0, 'POINT', 0, 'COMMA')} + ' VND'">0 VND</td>
+            <td>
+                <a class="detail-link" th:href="@{/books/{id}(id=${book.id})}">Xem chi tiết</a>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</main>
+
+<div th:replace="~{fragments/footer :: siteFooter}"></div>
+</body>
+</html>
